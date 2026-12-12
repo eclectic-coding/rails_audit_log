@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Development Ruby raised from 4.0.9 to 4.0.10 to patch CVE-2026-132825 (`Ruby2Shell`)
+
 ## [1.6.0] - 2026-10-26
 
 ### Changed
